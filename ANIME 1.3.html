@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANIME</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      color: #00ffff;
+      overflow-x: hidden;
+      text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #00ffff;
+    }
+
+    /* Fondo animado con src */
+    .background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3em;
+      margin: 40px 0;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      color: #00ffff;
+      text-shadow: 0 0 10px #00ffff, 0 0 20px #00e6e6, 0 0 30px #00cccc;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 100px;
+      padding: 40px;
+    }
+
+    .movie {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 90%;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #00ffff;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .movie:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 40px #00ffff, 0 0 80px #00e6e6;
+    }
+
+    .movie:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .movie img {
+      width: 720px;
+      height: 960px;
+      border-radius: 15px;
+      object-fit: cover;
+      box-shadow: 0 0 25px #00ffff;
+    }
+
+    .movie .info {
+      width: 40%;
+      padding: 30px;
+    }
+
+    .movie .info h2 {
+      font-size: 2em;
+      color: #00ffff;
+      margin-bottom: 15px;
+    }
+
+    .movie .info p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      color: #c0ffff;
+    }
+
+    .movie .info a {
+      display: inline-block;
+      margin-top: 15px;
+      color: #00ffff;
+      text-decoration: none;
+      font-weight: bold;
+      text-shadow: 0 0 10px #00ffff;
+      border: 2px solid #00ffff;
+      padding: 8px 20px;
+      border-radius: 10px;
+      transition: all 0.3s;
+    }
+
+    .movie .info a:hover {
+      background-color: #00ffff;
+      color: #000;
+      box-shadow: 0 0 20px #00ffff, 0 0 40px #00e6e6;
+    }
+
+    @media (max-width: 1100px) {
+      .movie {
+        flex-direction: column;
+      }
+      .movie .info, .movie img {
+        width: 100%;
+      }
+      .movie img {
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fondo animado desde carpeta local -->
+  <img src="img/portada anime.gif" alt="Fondo Futurista" class="background">
+
+  <h1>Galería de Películas Futurista</h1>
+
+  <div class="container">
+
+    
+    <div class="movie">
+      <div class="info">
+        <h2>Attack of Titans</h2>
+        <p>Descripción breve de la película 1. Una historia llena de emoción y aventura.</p>
+        <a href="https://example.com/pelicula1">Ver Película</a>
+      </div>
+      <img src="img/titanes.jpg" alt="Película 1">
+    </div>
+
+    
+    <div class="movie">
+      <div class="info">
+        <h2>One push Man</h2>
+        <p>Descripción breve de la película 2. Suspenso, acción y tecnología futurista.</p>
+        <a href="https://example.com/pelicula2">Ver Película</a>
+      </div>
+      <img src="img/one push.jpg" alt="Película 2">
+    </div>
+
+    
+    <div class="movie">
+      <div class="info">
+        <h2>Re Zero</h2>
+        <p>Una aventura intergaláctica llena de efectos visuales impresionantes.</p>
+        <a href="https://example.com/pelicula3">Ver Película</a>
+      </div>
+      <img src="img/rezero.jpg" alt="Película 3">
+    </div>
+
+   
+    <div class="movie">
+      <div class="info">
+        <h2>Bleach</h2>
+        <p>Explora los límites de la inteligencia artificial y la humanidad.</p>
+        <a href="https://example.com/pelicula4">Ver Película</a>
+      </div>
+      <img src="img/bleach.jpg" alt="Película 4">
+    </div>
+
+    
+    <div class="movie">
+      <div class="info">
+        <h2>One Piece</h2>
+        <p>Una historia de amor y revolución en un mundo cibernético.</p>
+        <a href="https://example.com/pelicula5">Ver Película</a>
+      </div>
+      <img src="img/one piece.jpg" alt="Película 5">
+    </div>
+
+    
+    <div class="movie">
+      <div class="info">
+        <h2>Jujutsu Kaisen</h2>
+        <p>Una lucha contra el tiempo para salvar la realidad virtual del colapso.</p>
+        <a href="https://example.com/pelicula6">Ver Película</a>
+      </div>
+      <img src="img/jujutsu kaisen.jpg" alt="Película 6">
+    </div>
+
+   
+    <div class="movie">
+      <div class="info">
+        <h2>Chaisawman</h2>
+        <p>Una visión oscura del futuro dominado por máquinas y redes inteligentes.</p>
+        <a href="https://example.com/pelicula7">Ver Película</a>
+      </div>
+      <img src="img/el motosierra.jpg" alt="Película 7">
+    </div>
+
+   
+    <div class="movie">
+      <div class="info">
+        <h2>Solo Leveling</h2>
+        <p>Viajes en el tiempo, paradojas y una misión para cambiar el destino.</p>
+        <a href="https://example.com/pelicula8">Ver Película</a>
+      </div>
+      <img src="img/solo leveling.jpg" alt="Película 8">
+    </div>
+
+    
+    <div class="movie">
+      <div class="info">
+        <h2>Naruto</h2>
+        <p>Una historia llena de misterio en una metrópolis iluminada por neones.</p>
+        <a href="https://example.com/pelicula9">Ver Película</a>
+      </div>
+      <img src="img/naruto.jpg" alt="Película 9">
+    </div>
+
+    
+    <div class="movie">
+      <div class="info">
+        <h2>Dragon Ball</h2>
+        <p>El fin del mundo está cerca, pero la esperanza brilla entre los LEDs azules.</p>
+        <a href="https://example.com/pelicula10">Ver Película</a>
+      </div>
+      <img src="img/dragon ball.jpg" alt="Película 10">
+    </div>
+
+  </div>
+</body>
+</html>
